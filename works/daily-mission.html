@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>俺だけデイリーミッションのある人生｜Dante</title><meta name="description" content="毎日の小さな行動をこなすと、自分の分身が育ち、冒険が進みます。登録なしですぐ試せます。">
+<meta property="og:title" content="俺だけデイリーミッションのある人生｜Dante"><meta property="og:description" content="毎日の小さな行動をこなすと、自分の分身が育ち、冒険が進みます。登録なしですぐ試せます。"><meta property="og:type" content="website">
+<meta property="og:url" content="https://dante-app.github.io/works/daily-mission.html"><meta property="og:image" content="https://dante-app.github.io/img/ogp.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#main">本文へ</a>
+<header class="top"><a class="logo" href="../index.html"><img src="../img/icon.svg" alt="" width="32" height="32">Dante</a>
+<nav aria-label="メニュー"><a href="../index.html#works">作品</a><a href="../index.html#how">作り方</a><a href="../index.html#contact">連絡先</a></nav></header>
+<main id="main"><article class="case"><p class="kind">習慣・目標管理のゲームアプリ<span class="st">公開中</span></p><h1>俺だけデイリーミッションのある人生</h1><p class="lead">毎日の小さな行動をこなすと、自分の分身が育ち、冒険が進みます。登録なしですぐ試せます。</p>
+<p class="acts"><a class="btn" href="https://daily-mission-3ofb.vercel.app" target="_blank" rel="noopener">アプリを開く</a></p><img class="main" src="../img/dm-home.png" alt="今日のミッションを3つ終えたホーム画面">
+<div class="cols"><div><h2>解きたかったこと</h2><p>習慣のアプリは、三日坊主になった日に責められている気がして開かなくなりがちです。続けた日はしっかり報われ、休んだ日は責められない。そういう道具を作りました。さぼっても分身の見た目は悪くならず、お知らせの文でも責めません。</p><h2>作ったもの</h2><p>ミッション、タイマー、スキルツリー、放置バトル、物語、記録までをひとつにまとめています。通信がなくても動き、ログインすればスマホとパソコンで同じ記録を使えます。</p><h2>難しかった判断：2台で別々に変えた記録</h2><p>後から送った端末が先の変更を消してしまう作りを、両方の変更を残す「3方向マージ」に改めました。スマホを機内モードにして2台で別々に記録し、同期後に両方が残ることを実機で確かめています。</p><h2>難しかった判断：お金の扱い</h2><p>カード情報はアプリにもサーバーにも持たず、支払いはStripeの画面に任せます。有料かどうかはサーバーの記録だけで決め、端末側の値は信用しません。テスト環境では、申し込みから解約まで通しました。</p><h2>品質の確かめ方</h2><p>計算、同期、描画などに323件の自動テストを用意し、変更のたびに確かめています。</p><h2>いまの課題</h2><p>iPhoneで閉じていても届く通知は、まだ実機で確認できていません。有料プランの開始前に、残りの点検を済ませます。</p></div>
+<aside><h2>使った技術</h2><ul><li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Supabase</li><li>Stripe</li><li>Vitest</li></ul><h2>料金</h2><p>基本無料。有料プラン（月480円、年3,800円、買い切り9,800円）は準備中です。</p></aside></div>
+<figure><img src="../img/dm-adventure.png" alt="" loading="lazy"><figcaption>行動した分だけ、分身の冒険が進む</figcaption></figure><figure><img src="../img/dm-chara.png" alt="" loading="lazy"><figcaption>分身のドット絵はすべて自前で描画</figcaption></figure><figure><img src="../img/dm-shop.png" alt="" loading="lazy"><figcaption>有料プランの画面。いまは「準備中」</figcaption></figure>
+<p class="next"><a href="earth-observatory.html">次の作品：地球観測室</a></p></article></main>
+<footer><p>© 2026 Dante</p></footer></body></html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>定食と珈琲 こもれび（架空の店舗・制作見本）</title>
+<style>
+  :root { --ink:#2b2622; --sub:#6f655c; --cream:#f7f1e8; --wood:#8a5a3b; --leaf:#5c7a4f; --line:#e4d9c9; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family: "Hiragino Mincho ProN", "Yu Mincho", serif; color:var(--ink); background:var(--cream); line-height:1.9; }
+  .sans { font-family: system-ui, "Hiragino Sans", "Yu Gothic UI", sans-serif; }
+  .notice { background:#7a2e1d; color:#fff; text-align:center; font-size:12px; padding:4px; font-family:system-ui,sans-serif; }
+  nav { position:sticky; top:0; z-index:5; background:rgba(247,241,232,.94); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); }
+  nav .in { max-width:1040px; margin:auto; display:flex; align-items:center; padding:10px 20px; gap:20px; }
+  nav .logo { font-size:20px; font-weight:700; margin-right:auto; letter-spacing:.1em; }
+  nav a { color:var(--ink); text-decoration:none; font-size:14px; }
+  nav a.cta { background:var(--wood); color:#fff; padding:6px 14px; border-radius:999px; }
+  @media (max-width:640px){ nav a:not(.cta){ display:none; } }
+  .hero { min-height:72vh; display:grid; place-items:center; text-align:center; padding:60px 20px; color:#fff;
+    background: linear-gradient(rgba(43,38,34,.45), rgba(43,38,34,.55)),
+      radial-gradient(circle at 20% 30%, #c79a6b 0, transparent 40%), radial-gradient(circle at 80% 70%, #6d8a5c 0, transparent 45%), linear-gradient(135deg,#8a5a3b,#3f3a2f); }
+  .hero h1 { font-size: clamp(30px, 6vw, 56px); margin:0; letter-spacing:.15em; font-weight:600; }
+  .hero p { font-size: clamp(15px, 2.2vw, 19px); margin:16px 0 28px; }
+  .hero a { display:inline-block; border:1px solid #fff; color:#fff; padding:10px 28px; text-decoration:none; border-radius:999px; }
+  section { max-width:1040px; margin:auto; padding:72px 20px; }
+  h2 { text-align:center; font-size:26px; letter-spacing:.2em; margin:0 0 8px; }
+  .en { text-align:center; color:var(--wood); font-size:12px; letter-spacing:.3em; margin-bottom:36px; font-family:system-ui,sans-serif; }
+  .about { display:grid; grid-template-columns: 1fr 1fr; gap:40px; align-items:center; }
+  @media (max-width:760px){ .about { grid-template-columns:1fr; } }
+  .ph { aspect-ratio: 4/3; border-radius:6px; background: repeating-linear-gradient(45deg,#e6d8c3,#e6d8c3 12px,#efe4d4 12px,#efe4d4 24px);
+        display:grid; place-items:center; color:var(--sub); font-size:13px; font-family:system-ui,sans-serif; }
+  .menu { display:grid; grid-template-columns: repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+  .item { background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden; }
+  .item .ph { border-radius:0; aspect-ratio:16/10; }
+  .item div.b { padding:14px 16px; }
+  .item h3 { margin:0; font-size:17px; display:flex; justify-content:space-between; }
+  .item h3 span { color:var(--wood); font-family:system-ui,sans-serif; font-size:15px; }
+  .item p { margin:6px 0 0; font-size:14px; color:var(--sub); }
+  .tag { display:inline-block; font-size:11px; background:var(--leaf); color:#fff; padding:0 8px; border-radius:999px; margin-left:6px; vertical-align:middle; font-family:system-ui,sans-serif; }
+  .info { display:grid; grid-template-columns: 1fr 1fr; gap:32px; }
+  @media (max-width:760px){ .info { grid-template-columns:1fr; } }
+  dl { display:grid; grid-template-columns: 7em 1fr; margin:0; font-size:15px; }
+  dt, dd { padding:10px 0; border-bottom:1px solid var(--line); margin:0; }
+  dt { color:var(--sub); }
+  .map { aspect-ratio: 4/3; border-radius:6px; background:#e9e2d6; display:grid; place-items:center; color:var(--sub); font-size:13px; font-family:system-ui,sans-serif; border:1px solid var(--line); }
+  .status { display:inline-block; font-size:13px; padding:2px 10px; border-radius:999px; font-family:system-ui,sans-serif; margin-bottom:12px; }
+  .open { background:#e3efdc; color:#2f5a1f; } .closed { background:#f3e0dc; color:#7a2e1d; }
+  .contact { text-align:center; background:#fff; border-radius:10px; border:1px solid var(--line); padding:40px 20px; }
+  .contact a.tel { font-size:28px; color:var(--ink); text-decoration:none; font-family:system-ui,sans-serif; letter-spacing:.05em; }
+  footer { text-align:center; padding:28px; font-size:12px; color:var(--sub); font-family:system-ui,sans-serif; }
+</style>
+</head>
+<body>
+<div class="notice">※ これは架空の店舗を題材にしたWebページ制作の見本です</div>
+<nav><div class="in">
+  <div class="logo">こもれび</div>
+  <a href="#about">お店について</a><a href="#menu">メニュー</a><a href="#info">店舗情報</a>
+  <a class="cta sans" href="#contact">ご予約</a>
+</div></nav>
+
+<header class="hero">
+  <div>
+    <h1>定食と珈琲 こもれび</h1>
+    <p>季節の野菜と、ていねいに淹れた一杯を。<br>まちの台所のような、ちいさな食堂です。</p>
+    <a href="#menu" class="sans">メニューを見る</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>お店について</h2><div class="en">ABOUT</div>
+  <div class="about">
+    <div class="ph">店内の写真（ご支給の写真に差し替え）</div>
+    <div>
+      <p>近くの農家さんから届く野菜を中心に、毎日食べても疲れない定食をお出ししています。</p>
+      <p>食後には、自家焙煎の珈琲をどうぞ。お昼はひとりでも、夕方は友人とゆっくりでも。木のぬくもりのある店内で、お待ちしています。</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <h2>メニュー</h2><div class="en">MENU</div>
+  <div class="menu">
+    <div class="item"><div class="ph">料理写真</div><div class="b"><h3>日替わり定食<span>¥980</span></h3><p>主菜・小鉢2品・ご飯・味噌汁。内容は店頭の黒板で。</p></div></div>
+    <div class="item"><div class="ph">料理写真</div><div class="b"><h3>鶏の塩麹焼き定食<span>¥1,100</span></h3><p>一晩漬けた鶏もも肉を、皮目からこんがりと。</p></div></div>
+    <div class="item"><div class="ph">料理写真</div><div class="b"><h3>季節野菜のカレー<span class="tag">数量限定</span><span>¥1,050</span></h3><p>野菜のうまみたっぷり、やさしい辛さです。</p></div></div>
+    <div class="item"><div class="ph">ドリンク写真</div><div class="b"><h3>こもれびブレンド<span>¥480</span></h3><p>深煎りでコクのある、当店の定番。定食と一緒なら ¥300。</p></div></div>
+  </div>
+  <p class="sans" style="text-align:center;font-size:13px;color:var(--sub);margin-top:20px">表示価格はすべて税込です。</p>
+</section>
+
+<section id="info">
+  <h2>店舗情報</h2><div class="en">INFORMATION</div>
+  <div class="info">
+    <div>
+      <span class="status sans" id="status"></span>
+      <dl>
+        <dt>住所</dt><dd>〒000-0000 ◯◯県◯◯市◯◯町1-2-3</dd>
+        <dt>営業時間</dt><dd>11:30〜15:00（L.O. 14:30）<br>17:30〜21:00（L.O. 20:30）</dd>
+        <dt>定休日</dt><dd>月曜日・第3火曜日</dd>
+        <dt>席数</dt><dd>カウンター6席・テーブル12席</dd>
+        <dt>お支払い</dt><dd>現金・各種カード・QRコード決済</dd>
+      </dl>
+    </div>
+    <div class="map">地図（Googleマップを埋め込み）</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact">
+    <h2 style="letter-spacing:.1em">ご予約・お問い合わせ</h2>
+    <p>夜のご予約はお電話で承ります。</p>
+    <a class="tel" href="tel:000-0000-0000">00-0000-0000</a>
+    <p class="sans" style="font-size:13px;color:var(--sub)">受付時間 11:00〜20:00（定休日を除く）</p>
+  </div>
+</section>
+
+<footer>© 定食と珈琲 こもれび（架空） ／ 制作見本</footer>
+
+<script>
+// 現在の曜日・時刻から「営業中／準備中」を自動表示
+(function(){
+  const now = new Date(), d = now.getDay(), m = now.getHours()*60 + now.getMinutes();
+  const week = Math.ceil(now.getDate()/7);
+  const closedDay = d === 1 || (d === 2 && week === 3);
+  const open = !closedDay && ((m>=690 && m<900) || (m>=1050 && m<1260));
+  const el = document.getElementById('status');
+  el.textContent = closedDay ? '本日は定休日です' : open ? 'ただいま営業中' : 'ただいま準備中';
+  el.className += open ? ' open' : ' closed';
+})();
+</script>
+</body>
+</html>

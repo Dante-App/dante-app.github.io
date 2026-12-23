@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>地球観測室｜Dante</title><meta name="description" content="世界の災害警報を1時間ごとに自動で集め、3Dの地球の上に映します。課題の重要度と緊急度も図で比べられます。">
+<meta property="og:title" content="地球観測室｜Dante"><meta property="og:description" content="世界の災害警報を1時間ごとに自動で集め、3Dの地球の上に映します。課題の重要度と緊急度も図で比べられます。"><meta property="og:type" content="website">
+<meta property="og:url" content="https://dante-app.github.io/works/earth-observatory.html"><meta property="og:image" content="https://dante-app.github.io/img/ogp.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"></head>
+<body><a class="skip" href="#main">本文へ</a>
+<header class="top"><a class="logo" href="../index.html"><img src="../img/icon.svg" alt="" width="32" height="32">Dante</a>
+<nav aria-label="メニュー"><a href="../index.html#works">作品</a><a href="../index.html#how">作り方</a><a href="../index.html#contact">連絡先</a></nav></header>
+<main id="main"><article class="case"><p class="kind">世界の課題を見渡す3D地球儀<span class="st">公開中（試作）</span></p><h1>地球観測室</h1><p class="lead">世界の災害警報を1時間ごとに自動で集め、3Dの地球の上に映します。課題の重要度と緊急度も図で比べられます。</p>
+<p class="acts"><a class="btn" href="https://dante-app.github.io/earth-observatory/" target="_blank" rel="noopener">アプリを開く</a></p><img class="main" src="../img/eo.png" alt="宇宙に浮かぶ3Dの地球と、災害警報の一覧">
+<div class="cols"><div><h2>解きたかったこと</h2><p>世界の問題は、ニュースごとに切り離されて届きます。どこで何が起き、何が流れを止めているのかを、ひと目で見渡せる画面が欲しいと考えました。</p><h2>作ったもの</h2><p>国にカーソルを合わせると光り、押すとその国の課題、解決策、歴史が出ます。日本については、公式統計をもとに産業別の規模とつながりも見られます。</p><h2>難しかった判断：お金をかけずに毎時動かす</h2><p>無料の範囲だけで毎時更新するため、GitHub Actionsで収集し、結果をファイルに保存して配信しています。予約実行は遅れたり飛んだりするので、終わる前に次の回を起動する「リレー方式」にしました。</p><h2>データの扱い</h2><p>災害警報は国連とEUの仕組みであるGDACS、日本の産業は内閣府や総務省の統計が出典です。一方、課題や重要度の多くは、試作のための仮の整理です。画面を見るときはその前提でご覧ください。</p></div>
+<aside><h2>使った技術</h2><ul><li>JavaScript</li><li>GitHub Actions</li><li>GDACS API</li><li>GitHub Pages</li></ul><h2>料金</h2><p>無料です。</p></aside></div>
+<figure><img src="../img/eo-lab.png" alt="" loading="lazy"><figcaption>分析室。重要度、緊急度、影響力で課題を並べる</figcaption></figure>
+<p class="next"><a href="hatsuon.html">次の作品：発音練習アプリ</a></p></article></main>
+<footer><p>© 2026 Dante</p></footer></body></html>
